@@ -10,7 +10,25 @@
     <header>
         <h1>Job Portal</h1>
         <nav>
+            <div class="controls">
+                <button id="add-job-btn">Post a New Job</button>
 
+                <select id="sort-jobs">
+                    <option value="newest">Sort by Date (Newest)</option>
+                    <option value="oldest">Sort by Date (Oldest)</option>
+                </select>
+
+                <div class="role-toggle">
+                    <span>Job Seeker</span>
+
+                    <label class="switch">
+                        <input type="checkbox" id="role-switch">
+                        <span class="slider round"></span>
+                    </label>
+
+                    <span>Recruiter</span>
+                </div>
+            </div>
         </nav>
     </header>
 
